@@ -12,7 +12,7 @@ in pithy, a new script is made by just going to any url after http://<your addre
 
 off the bat there's a help library called pithy when you install pithy.  like anything in python, just write:
 
-`from pithy import *`
+    from pithy import *
 
 you can view (and edit) the library at any point by going to http://<your address>:<port you spec'd>/pithy.
 
@@ -31,41 +31,39 @@ there you go.
 
 python is great because it just spits out what you want.  If you tell python
 
-`for i in range(10): print i`
+    for i in range(10): print i
 
 you'll get a out that counts
 
-`
-0  
-1  
-2  
-3  
-4  
-5  
-6  
-7  
-8  
-9  `
+    0  
+    1  
+    2  
+    3  
+    4  
+    5  
+    6  
+    7  
+    8  
+    9
 
 now, this is useful for outputs: but lets say we want to make (or fake) a dynamic plot: imagine we're measuring something with an arduino?  we'd rather not have 10 plots plotted on a page, that'd be confusing. 
 
 pithy has some tricks for this.  imagine you have a time series, 'ts' and corresponding temperature array that you append to.  you might want code that looks like this:
 
-`
-from pithy import * 
-from temp_sensor import get_temp
-import time
 
-ts = []
-temps = []
+    from pithy import * 
+    from temp_sensor import get_temp
+    import time
+    
+    ts = []
+    temps = []
 
-while True:
-   ts.append(time.time())
-   temps.append(get_temp())
-   plot(ts,temps)
-   showme()
-  time.sleep(30)
-`
+    while True:
+       ts.append(time.time())
+       temps.append(get_temp())
+       plot(ts,temps)
+       showme()
+       time.sleep(30)
 
 the problem with the above code is that you'll get an infinitely long row of plots and a very slow webpage.  pithy has an automagic way of dealing with this:
 
@@ -83,7 +81,7 @@ here's how it works.  imagine you have an analysis you want to run.  you right i
 
 on your server, in the pithy directory, run
 
-`node shower.js <your port here>`
+    node shower.js <your port here>
 
 now, when you send you code out, replace the port for index.js with the port for shower.js.  when your colleague goes to that port, it will just look like a webpage, but it will run the analysis you wrote.  anything you run in pithy will be automatically update to run in shower.  
 
@@ -91,25 +89,25 @@ now, you might ask: this is great, but what about applying the same analysis to 
 
 imagine you've written a program in python named "argtest.py" that looks like this:
 
-`
-import sys
 
-for i in range(1,len(sys.argv)):
-    print "Argument ",i,"is '",sys.argv[i],"'"
-`
+    import sys
+    
+    for i in range(1,len(sys.argv)):
+        print "Argument ",i,"is '",sys.argv[i],"'"
+
 
 if you ran this in your command line
 
-`python argtest.py the house is great`
+    python argtest.py the house is great
 
 you'd get this output:
 
-`
-Argument 1 is ' the '
-Argument 2 is ' house '
-Argument 3 is ' is '
-Argument 4 is ' great '
-`
+
+    Argument 1 is ' the '
+    Argument 2 is ' house '
+    Argument 3 is ' is '
+    Argument 4 is ' great '
+
 
 in pithy _we use the url like the command line_, so if you have a pithy script called argtest, then going to
 
@@ -117,12 +115,10 @@ in pithy _we use the url like the command line_, so if you have a pithy script c
 
 will also yield:
 
-`
-5
-Argument 1 is ' the '
-Argument 2 is ' house '
-Argument 3 is ' is '
-Argument 4 is ' great '
-`
+    Argument 1 is ' the '
+    Argument 2 is ' house '
+    Argument 3 is ' is '
+    Argument 4 is ' great '
+
 
 the power of this: you can make web pages with auto generating urls that pass information to run scripts.  it's really very powerful.  
