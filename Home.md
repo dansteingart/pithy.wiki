@@ -36,16 +36,16 @@ python is great because it just spits out what you want.  If you tell python
 you'll get a out that counts
 
 `
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9`
+0  
+1  
+2  
+3  
+4  
+5  
+6  
+7  
+8  
+9  `
 
 now, this is useful for outputs: but lets say we want to make (or fake) a dynamic plot: imagine we're measuring something with an arduino?  we'd rather not have 10 plots plotted on a page, that'd be confusing. 
 
