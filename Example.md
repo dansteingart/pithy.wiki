@@ -16,4 +16,3 @@ Paste this into your pithy page to generate a graph
     ylabel("y")
     title("Now With Labels")
     showme() 
-`
