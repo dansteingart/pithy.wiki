@@ -1,6 +1,7 @@
 Paste this into your pithy page to generate a graph
 
-
+    ```
+    from pithy import *
     a = linspace(0,1,100)
     b = sqrt(a)
     c = a**2
@@ -16,3 +17,4 @@ Paste this into your pithy page to generate a graph
     ylabel("y")
     title("Now With Labels")
     showme() 
+    ```
