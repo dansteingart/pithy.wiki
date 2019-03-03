@@ -1,4 +1,3 @@
-# life is best when it's pithy
 ## what is pithy?
 ### at its simplest
 pithy is python in your browser.  it's not (yet) an interactive shell.  there's code on the left, and there's output on the right.  you write a program. run it.  share the url.  fork the url "with copy to" in the upper right hand.  pithy saves _every_ diff you do, so you can always roll back.  *almost* anything you can do with python you can do with pithy: sudo easy_install/pip/whatever your favorite libraries, and then import them.
