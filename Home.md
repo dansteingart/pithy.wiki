@@ -1,13 +1,13 @@
-#life is best when it's pithy
-##what is pithy?
-###at its simplest
+# life is best when it's pithy
+## what is pithy?
+### at its simplest
 pithy is python in your browser.  it's not (yet) an interactive shell.  there's code on the left, and there's output on the right.  you write a program. run it.  share the url.  fork the url "with copy to" in the upper right hand.  pithy saves _every_ diff you do, so you can always roll back.  *almost* anything you can do with python you can do with pithy: sudo easy_install/pip/whatever your favorite libraries, and then import them.
 
 how do you get files into the system to analyze?  good question: I'm assuming you've got that covered.  if not I've got that covered for you here:  https://github.com/dansteingart/pyDrop.  
 
 but it's just python, you can use anything. for example drop.io api and urllib(2), or even wgets.  
 
-###digging in a bit more
+### digging in a bit more
 in pithy, a new script is made by just going to any url after `http://<your address>:<port you spec'd>/<NAME_HERE>`.  if you don't specify a name pithy will generate a random string for you.  this can then be called _from any other script_.  e.g. 
 
 ```python
@@ -22,7 +22,7 @@ you can view (and edit) the library at any point by going to `http://<your addre
 
 something you'll probably want to use right away is `showme()`.  `showme()` is like `show()` for pylab but enables inline output in your browser.  we'll come back to this later. 
 
-###and little bit more
+### and little bit more
 pithy is to python what google docs is writing.  when you share a url you can code together, and watch analyses together.  why is this useful? do you find yourself
 
 - teaching a class?
@@ -31,7 +31,7 @@ pithy is to python what google docs is writing.  when you share a url you can co
 
 there you go.
 
-###and a little bit more
+### and a little bit more
 
 python is great because it just spits out what you want.  If you tell python
 ```python
