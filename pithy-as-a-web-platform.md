@@ -1,4 +1,3 @@
-# pithy as a web platform
 ## overview
 You're familiar with pithy now for collaborative coding and data analysis. Once you have an effective analysis, you can run this in place for automatic report generation and/or a  web-api backend. Note that this _not_ a replacement for a hardened production service, but for quick/dirty/low usage services it is _much_ faster than spinning up a dedicated service.
 
